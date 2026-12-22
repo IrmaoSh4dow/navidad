@@ -1,0 +1,296 @@
+@keyframes star-twinkle {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+@keyframes ocean-drift {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(-2.5%, 1.2%, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes compass-sway {
+  0%,
+  100% {
+    transform: rotate(-8deg);
+  }
+  50% {
+    transform: rotate(6deg);
+  }
+}
+
+@keyframes needle-seek {
+  0%,
+  100% {
+    transform: rotate(-18deg);
+  }
+  50% {
+    transform: rotate(14deg);
+  }
+}
+
+@keyframes light-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.18);
+  }
+}
+
+@keyframes envelope-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes seal-crack {
+  0% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+  40% {
+    transform: scale(1.08) rotate(-6deg);
+  }
+  100% {
+    transform: scale(0.4) rotate(18deg);
+    opacity: 0;
+  }
+}
+
+@keyframes flap-open {
+  0% {
+    transform: rotateX(0deg);
+  }
+  100% {
+    transform: rotateX(-180deg);
+  }
+}
+
+@keyframes parchment-rise {
+  0% {
+    transform: translateY(28%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(-34%);
+    opacity: 1;
+  }
+}
+
+@keyframes fade-rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes narration-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+    letter-spacing: 0.04em;
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    letter-spacing: 0.01em;
+  }
+}
+
+@keyframes stage-enter {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes letter-unfold {
+  0% {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes poster-drop {
+  from {
+    opacity: 0;
+    transform: translateY(36px) rotate(var(--tilt, 0deg)) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(var(--tilt, 0deg)) scale(1);
+  }
+}
+
+@keyframes particle-rise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0) scale(0.6);
+  }
+  18% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--dx, 0), -120px, 0) scale(1);
+  }
+}
+
+@keyframes confetti-fall {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -12vh, 0) rotate(0deg);
+  }
+  12% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--dx, 0), 110vh, 0) rotate(240deg);
+  }
+}
+
+@keyframes route-fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes option-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-4px);
+  }
+  75% {
+    transform: translateX(4px);
+  }
+}
+
+@keyframes viewer-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes map-dash {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+
+.anim-star {
+  animation: star-twinkle 4.8s ease-in-out infinite;
+}
+
+.anim-ocean {
+  animation: ocean-drift 18s ease-in-out infinite;
+}
+
+.anim-compass {
+  animation: compass-sway 9s ease-in-out infinite;
+}
+
+.anim-needle {
+  animation: needle-seek 7s ease-in-out infinite;
+  transform-origin: 50% 50%;
+}
+
+.anim-light {
+  animation: light-pulse 2.8s ease-in-out infinite;
+}
+
+.anim-envelope {
+  animation: envelope-float 5.5s ease-in-out infinite;
+}
+
+.anim-stage {
+  animation: stage-enter 0.7s ease both;
+}
+
+.anim-letter {
+  animation: letter-unfold 0.95s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.anim-fade {
+  animation: fade-rise 0.6s ease both;
+}
+
+.anim-narration {
+  animation: narration-in 0.8s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-star,
+  .anim-ocean,
+  .anim-compass,
+  .anim-needle,
+  .anim-light,
+  .anim-envelope,
+  .anim-stage,
+  .anim-letter,
+  .anim-fade,
+  .anim-narration,
+  .intro-invite,
+  .intro-kicker,
+  .envelope.is-opening .wax-seal,
+  .envelope.is-opening .envelope-flap,
+  .envelope.is-opening .envelope-scroll,
+  .map-route,
+  .particle,
+  .confetti-piece,
+  .poster-card,
+  .route-progress-fill,
+  .quiz-option.is-wrong {
+    animation: none !important;
+    transition: none !important;
+  }
+}
