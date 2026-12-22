@@ -284,11 +284,14 @@ export function Intro({ opening, onStart }: IntroProps) {
             <p className="intro-kicker">Grand Line · Nochebuena</p>
             <div className={`envelope ${opening ? 'is-opening' : 'anim-envelope'}`}>
               <div className="envelope-body" />
+              <div className="envelope-liner" />
               <div className="envelope-scroll">
                 <span>Para Sara</span>
               </div>
               <div className="envelope-pocket" />
-              <div className="envelope-flap" />
+              <div className="envelope-flap">
+                <span className="envelope-flap-back" />
+              </div>
               <div className="wax-seal" aria-hidden="true">
                 S
               </div>

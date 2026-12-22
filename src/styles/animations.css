@@ -67,11 +67,14 @@
     transform: scale(1) rotate(0deg);
     opacity: 1;
   }
-  40% {
-    transform: scale(1.08) rotate(-6deg);
+  28% {
+    transform: scale(1.08) rotate(-10deg);
+  }
+  52% {
+    transform: scale(0.96) rotate(8deg);
   }
   100% {
-    transform: scale(0.4) rotate(18deg);
+    transform: translateY(34px) scale(0.62) rotate(26deg);
     opacity: 0;
   }
 }
@@ -80,19 +83,34 @@
   0% {
     transform: rotateX(0deg);
   }
+  72% {
+    transform: rotateX(-172deg);
+  }
   100% {
-    transform: rotateX(-180deg);
+    transform: rotateX(-158deg);
   }
 }
 
 @keyframes parchment-rise {
   0% {
-    transform: translateY(28%);
+    transform: translateY(46%);
     opacity: 0;
   }
-  100% {
-    transform: translateY(-34%);
+  22% {
     opacity: 1;
+  }
+  100% {
+    transform: translateY(-32%);
+    opacity: 1;
+  }
+}
+
+@keyframes envelope-settle {
+  0% {
+    transform: translateY(-6px);
+  }
+  100% {
+    transform: translateY(0);
   }
 }
 
@@ -143,7 +161,7 @@
 @keyframes letter-unfold {
   0% {
     opacity: 0;
-    transform: translateY(18px);
+    transform: translateY(22px);
   }
   100% {
     opacity: 1;
@@ -281,6 +299,10 @@
   .anim-narration,
   .intro-invite,
   .intro-kicker,
+  .intro-title,
+  .intro-subtitle,
+  .intro-actions,
+  .envelope.is-opening,
   .envelope.is-opening .wax-seal,
   .envelope.is-opening .envelope-flap,
   .envelope.is-opening .envelope-scroll,

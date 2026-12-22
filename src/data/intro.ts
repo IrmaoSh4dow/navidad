@@ -1,3 +1,20 @@
+export const introPre = {
+  kicker: 'Antes de la aventura',
+  lines: [
+    '¿Es irónico, no?',
+    'Quién iba a pensar que nuestros personajes finalmente terminarían juntos.',
+    'Al final, la conexión que tenemos es increíble.',
+    'Tú entiendes mi humor y yo el tuyo, y es por eso que somos la dupla perfecta.',
+    'Así que dejaré por aquí una de las primeras impresiones que tuve de ti en rol, y que fue lo que flechó a Grant. Jaja.',
+  ],
+  videoSrc: '/video/preintro.mp4',
+  videoMissing: 'Añade el vídeo en public/video/preintro.mp4.',
+  continueLabel: 'Continuar',
+  skipLabel: 'Saltar el relato',
+  continueHint: 'Pulsa para continuar',
+  videoHint: 'El botón Continuar aparece al terminar el vídeo',
+}
+
 export const introLegend = {
   kicker: 'Antes de zarpar',
   imageSrc: '/images/agentes-hv.png',

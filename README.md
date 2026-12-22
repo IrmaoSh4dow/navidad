@@ -15,9 +15,11 @@ Edita `src/data/questions.ts`. Cada pregunta tiene el enunciado, cuatro opciones
 
 ## Cambiar el relato de bienvenida
 
-Edita `src/data/intro.ts`. Ahí están la historia de los agentes H y V, las frases de la narración inicial, el texto para saltarla y la indicación para continuar.
+Edita `src/data/intro.ts`. Ahí están la pre-intro, la historia de los agentes H y V, las frases de la narración inicial, el texto para saltarla y la indicación para continuar.
 
 La imagen de esa historia está en `public/images/agentes-hv.png`. Si quieres usar otra, sustituye ese archivo o cambia `imageSrc` en `src/data/intro.ts`.
+
+El vídeo de la pre-intro va en `public/video/preintro.mp4`. Cuando termina, aparece el botón Continuar.
 
 ## Cambiar la carta
 

@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Intro } from './components/Intro'
+import { PreIntro } from './components/PreIntro'
 import { Letter } from './components/Letter'
 import { Quiz, type QuizProgress } from './components/Quiz'
 import { Treasure } from './components/Treasure'
@@ -119,6 +120,9 @@ function GoldConfetti() {
 export default function App() {
   const saved = readSavedExperience()
   const [stage, setStage] = useState<Stage>(saved?.stage ?? 'intro')
+  const [showPreintro, setShowPreintro] = useState(
+    () => !saved || saved.stage === 'intro',
+  )
   const [quiz, setQuiz] = useState<QuizProgress>(saved?.quiz ?? emptyQuiz())
   const [opening, setOpening] = useState(false)
   const [showParticles, setShowParticles] = useState(false)
@@ -176,13 +180,14 @@ export default function App() {
       setOpening(false)
       setShowParticles(false)
       setStage('quiz')
-    }, 1900)
+    }, 2800)
   }
 
   const resetExperience = () => {
     localStorage.removeItem(STORAGE_KEY)
     setQuiz(emptyQuiz())
     setStage('intro')
+    setShowPreintro(true)
     setOpening(false)
     setShowParticles(false)
     setShowConfetti(false)
@@ -236,7 +241,10 @@ export default function App() {
       {showParticles ? <WarmParticles /> : null}
       {showConfetti ? <GoldConfetti /> : null}
 
-      {stage === 'intro' ? (
+      {stage === 'intro' && showPreintro ? (
+        <PreIntro onContinue={() => setShowPreintro(false)} />
+      ) : null}
+      {stage === 'intro' && !showPreintro ? (
         <Intro opening={opening} onStart={startAdventure} />
       ) : null}
       {stage === 'quiz' ? (
@@ -250,7 +258,12 @@ export default function App() {
         <Letter onContinue={() => setStage('treasure')} />
       ) : null}
       {stage === 'treasure' ? (
-        <Treasure onRestart={() => setStage('intro')} />
+        <Treasure
+          onRestart={() => {
+            setStage('intro')
+            setShowPreintro(true)
+          }}
+        />
       ) : null}
     </div>
   )

@@ -52,6 +52,7 @@ export function Letter({ onContinue }: LetterProps) {
           <div className="letter-signoff">
             <p>{letter.closing}</p>
             <p>{letter.signature}</p>
+            <p>{letter.postscript}</p>
           </div>
         </div>
         <div className="letter-seal-row" aria-hidden="true">
