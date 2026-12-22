@@ -31,6 +31,8 @@ Coloca estos archivos, sin recortarlos:
 
 - `public/images/cartel.png`
 - `public/images/mugiwara-crew.png`
+- `public/images/la-cena.png`
+- `public/images/eterna-capitana.png`
 
 Si todavía no existen, la galería muestra un marcador elegante con el nombre del archivo esperado.
 

@@ -25,6 +25,20 @@ const posters: Poster[] = [
     caption: 'La tripulación',
     fileName: 'mugiwara-crew.png',
   },
+  {
+    id: 'dinner',
+    src: '/images/la-cena.png',
+    alt: 'La cena',
+    caption: 'LA CENA',
+    fileName: 'la-cena.png',
+  },
+  {
+    id: 'captain',
+    src: '/images/eterna-capitana.png',
+    alt: 'Eterna capitana',
+    caption: 'ETERNA CAPITANA',
+    fileName: 'eterna-capitana.png',
+  },
 ]
 
 type TreasureProps = {

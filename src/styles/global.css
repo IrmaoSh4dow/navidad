@@ -1218,6 +1218,16 @@ img {
   animation-delay: 0.16s;
 }
 
+.poster-card:nth-child(3) {
+  --tilt: 1.4deg;
+  animation-delay: 0.28s;
+}
+
+.poster-card:nth-child(4) {
+  --tilt: -1.5deg;
+  animation-delay: 0.4s;
+}
+
 .poster-card:hover,
 .poster-card:focus-within {
   transform: rotate(0deg) translateY(-4px);
