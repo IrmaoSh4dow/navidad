@@ -19,7 +19,7 @@ Edita `src/data/intro.ts`. Ahí están la pre-intro, la historia de los agentes 
 
 La imagen de esa historia está en `public/images/agentes-hv.png`. Si quieres usar otra, sustituye ese archivo o cambia `imageSrc` en `src/data/intro.ts`.
 
-El vídeo de la pre-intro va en `public/video/preintro.mp4`. Cuando termina, aparece el botón Continuar.
+El vídeo de la pre-intro va en `public/video/preintro.mp4`. Cuando termina, aparece el botón Continuar. Mientras el vídeo carga o se reproduce, también hay un botón Saltar vídeo por si no arranca o se queda cargando.
 
 ## Cambiar la carta
 

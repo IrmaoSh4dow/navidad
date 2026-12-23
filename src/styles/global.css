@@ -594,6 +594,14 @@ img {
   margin-top: 0.2rem;
 }
 
+.preintro-video .intro-actions + .intro-actions {
+  margin-top: 0.75rem;
+}
+
+.preintro-video .btn-ghost {
+  min-width: min(240px, 100%);
+}
+
 .intro-narration.is-legend {
   width: min(860px, 100%);
 }

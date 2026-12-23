@@ -30,6 +30,14 @@ export function PreIntro({ onContinue }: PreIntroProps) {
     setPhase('video')
   }
 
+  const skipVideo = () => {
+    const video = videoRef.current
+    if (video) {
+      video.pause()
+    }
+    onContinue()
+  }
+
   const advanceText = () => {
     if (phase !== 'text' || advancingRef.current) return
     advancingRef.current = true
@@ -57,15 +65,20 @@ export function PreIntro({ onContinue }: PreIntroProps) {
   }, [currentLine, lineIndex, phase])
 
   useEffect(() => {
-    if (phase !== 'text') return
-
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === 'Enter' || event.key === ' ' || event.key === 'ArrowRight') {
-        event.preventDefault()
-        advanceText()
+      if (phase === 'text') {
+        if (event.key === 'Enter' || event.key === ' ' || event.key === 'ArrowRight') {
+          event.preventDefault()
+          advanceText()
+        }
+        if (event.key === 'Escape') {
+          goToVideo()
+        }
+        return
       }
+
       if (event.key === 'Escape') {
-        goToVideo()
+        skipVideo()
       }
     }
 
@@ -158,6 +171,11 @@ export function PreIntro({ onContinue }: PreIntroProps) {
           ) : (
             <p className="narration-hint">{introPre.videoHint}</p>
           )}
+          <div className="intro-actions">
+            <button type="button" className="btn btn-ghost" onClick={skipVideo}>
+              {introPre.skipVideoLabel}
+            </button>
+          </div>
         </div>
       )}
     </section>

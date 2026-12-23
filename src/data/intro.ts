@@ -11,6 +11,7 @@ export const introPre = {
   videoMissing: 'Añade el vídeo en public/video/preintro.mp4.',
   continueLabel: 'Continuar',
   skipLabel: 'Saltar el relato',
+  skipVideoLabel: 'Saltar vídeo',
   continueHint: 'Pulsa para continuar',
   videoHint: 'El botón Continuar aparece al terminar el vídeo',
 }
